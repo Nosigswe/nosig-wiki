@@ -13,7 +13,7 @@ AJS-37 och SF-37 skins för Viktor Röd, Viktor Blå, Viktor Gul, Viktor Grön o
 
 [Ladda ner](https://tinyurl.com/F22Viktor)
 
-![VFA-109 F-18](bilder/liveries-dcs-vfa-109-f-18.jpg)
+![VFA-109 F-18](bilder/liveries-dcs-vfa-109-f-18.png)
 
 ![VFA-109 F14B](bilder/liveries-dcs-vfa-109-f14b.jpg)
 

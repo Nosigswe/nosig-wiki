@@ -36,7 +36,7 @@ Begär, eller meddela, ingen taxi på Carrier ATC. Använd bara Carrier ATC på 
 
 Med ~45 sekunders intervall, ger flighten sina Salute-kommandon. Varje flightmedlem växlar Master Light switch till ON samtidigt som sin salute.
 
-![CASE 3 Departure, top-down](bilder/case-3-departure-top-down.jpg)
+![CASE 3 Departure, top-down](bilder/case-3-departure-top-down.png)
 
 *CASE 3 Departure, top-down*
 
@@ -70,7 +70,7 @@ Flight lead väljer när kanalbyte från Carrier ATC ska göras, men inte innan 
 
 ## Recovery
 
-![Carrier Control Area](bilder/case-1-carrier-control-area.jpg)
+![Carrier Control Area](bilder/case-1-carrier-control-area.png)
 
 *Carrier Control Area*
 

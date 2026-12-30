@@ -9,28 +9,28 @@ I formationer arbetar man med nummer utifrån vilken position man ska hålla. Nu
 
 ### Flank Vänster/ Fingertip Left
 
-![Flankvnummer](bilder/formationer-flankvnummer.jpg)
+![Flankvnummer](bilder/formationer-flankvnummer.png)
 
 ### Flank Höger/ Fingertip Right
 
-![Flankhnummer](bilder/formationer-flankhnummer.jpg)
+![Flankhnummer](bilder/formationer-flankhnummer.png)
 
 ### Långflank Vänster/ Echelon Left
 
-![Langflankvnummer](bilder/formationer-langflankvnummer.jpg)
+![Langflankvnummer](bilder/formationer-langflankvnummer.png)
 
 ### Långflank Höger / Echelon Right
 
-![Langflankhnummer](bilder/formationer-langflankhnummer.jpg)
+![Langflankhnummer](bilder/formationer-langflankhnummer.png)
 
 ### Trail
 
-![Trailnummer](bilder/formationer-trailnummer.jpg)
+![Trailnummer](bilder/formationer-trailnummer.png)
 
 ### Line abreast
 
-![Lineabnummer](bilder/formationer-lineabnummer.jpg)
+![Lineabnummer](bilder/formationer-lineabnummer.png)
 
 ### Combat spread
 
-![Combsp](bilder/formationer-combsp.jpg)
+![Combsp](bilder/formationer-combsp.png)

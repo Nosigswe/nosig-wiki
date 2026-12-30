@@ -34,7 +34,7 @@ Detta gör du genom att i OBS-programmet navigerar till:
 5. I tab-listan undertill klickar på: “**Inspelning**”.
 6. Ungefär sex steg nedåt på “**Kodare**” väljer du din encoder.
 
-![Skärmbild av "Inspelningsformat".](bilder/obs-skarmbild-av-inspelningsformat.jpg)
+![Skärmbild av "Inspelningsformat".](bilder/obs-skarmbild-av-inspelningsformat.png)
 
 *Skärmbild av "Inspelningsformat".*
 
@@ -50,7 +50,7 @@ En stor nackdel med att välja MP4 över MKV i OBS är att om det skulle hända 
 
 ### Kodarinställningar (Frivilligt, kan skippas)
 
-![Skärmbild av "Kodarinställningar".](bilder/obs-skarmbild-av-kodarinstallningar.jpg)
+![Skärmbild av "Kodarinställningar".](bilder/obs-skarmbild-av-kodarinstallningar.png)
 
 *Skärmbild av "Kodarinställningar".*
 
@@ -66,7 +66,7 @@ Resten av Kodarinställningarna behöver inte ändras och bör vara standardinst
 
 Navigera till: “Inställningar” -> “Video”.
 
-![Skärmbild av "Videoinställningar".](bilder/obs-skarmbild-av-videoinstallningar.jpg)
+![Skärmbild av "Videoinställningar".](bilder/obs-skarmbild-av-videoinstallningar.png)
 
 *Skärmbild av "Videoinställningar".*
 
@@ -101,7 +101,7 @@ För att välja rätt bitrate till upplösningen så rekommenderas följande gr�
 
 För att i huvudsak kunna påbörja inspelning i OBS så måste vi först se över hur scener och källor fungerar.
 
-![Skärmbild av "Spelintagning".](bilder/obs-skarmbild-av-spelintagning.jpg)
+![Skärmbild av "Spelintagning".](bilder/obs-skarmbild-av-spelintagning.png)
 
 *Skärmbild av "Spelintagning".*
 

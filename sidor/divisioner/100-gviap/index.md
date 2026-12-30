@@ -3,7 +3,7 @@ titel: "100.GvIAP"
 ordning: 8
 ---
 
-![100.gviap logo](bilder/100-gviap-logo.jpg)
+![100.gviap logo](bilder/100-gviap-logo.png)
 
 |  |  |
 | --- | --- |

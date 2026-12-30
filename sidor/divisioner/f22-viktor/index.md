@@ -3,7 +3,7 @@ titel: "F22 Viktor"
 ordning: 2
 ---
 
-![Viktor Vapen Flottilj](bilder/viktor-vapen-flottilj.jpg)
+![Viktor Vapen Flottilj](bilder/viktor-vapen-flottilj.png)
 
 |  |  |
 | --- | --- |

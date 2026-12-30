@@ -3,7 +3,7 @@ titel: "VFA-109"
 ordning: 3
 ---
 
-![VFA-109 PATCH](bilder/vfa-109-patch.jpg)
+![VFA-109 PATCH](bilder/vfa-109-patch.png)
 
 |  |  |
 | --- | --- |
@@ -25,7 +25,7 @@ ordning: 3
 
 ## Uppdrag
 
-![VFA-109 F/A-18C color scheme](bilder/vfa-109-f-a-18c-color-scheme.jpg)
+![VFA-109 F/A-18C color scheme](bilder/vfa-109-f-a-18c-color-scheme.png)
 
 *VFA-109 F/A-18C color scheme*
 

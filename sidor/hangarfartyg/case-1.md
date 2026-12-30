@@ -40,7 +40,7 @@ Med ~10 sekunders intervall, ger flighten sina Salute-kommandon. Varje flightmed
 "731 (Seven Three One), salute!"
 ```
 
-![CASE 1 Departure, top-down](bilder/case-1-departure-top-down.jpg)
+![CASE 1 Departure, top-down](bilder/case-1-departure-top-down.png)
 
 *CASE 1 Departure, top-down*
 
@@ -54,7 +54,7 @@ Flight lead väljer när kanalbyte från Carrier ATC ska göras.
 
 ## Recovery
 
-![Carrier Control Area](bilder/case-1-carrier-control-area.jpg)
+![Carrier Control Area](bilder/case-1-carrier-control-area.png)
 
 *Carrier Control Area*
 
@@ -112,7 +112,7 @@ FL: "715, 7.9" | om rote med 716 -> "715, low state 7.9"
 
 Har Marshal sagt "switch tower" ligger du kvar på Carrier ATC, trots begäran om byte (AI), Annars byter du till den kanal som Marshal meddelat. Gör ingen incheckning på den nya kanalen.
 
-![Översikt Carrier Control Zone och dess procedurer](bilder/case-1-oversikt-carrier-control-zone-och-dess-procedurer.jpg)
+![Översikt Carrier Control Zone och dess procedurer](bilder/case-1-oversikt-carrier-control-zone-och-dess-procedurer.png)
 
 *Översikt Carrier Control Zone och dess procedurer*
 
@@ -131,7 +131,7 @@ Vid höjdbyten i stacken genomförs dessa enligt följande:
 >
 > Sjunkning: Mellan punkt 3 och 1.
 
-![Översikt Commence](bilder/case-1-oversikt-commence.jpg)
+![Översikt Commence](bilder/case-1-oversikt-commence.png)
 
 *Översikt Commence*
 

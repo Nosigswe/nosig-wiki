@@ -19,7 +19,7 @@ Kolakartan med inritade kontrollzoner och terminalområden på F10-kartan för b
 
 *TMA för Bodø*
 
-![Airport Diagram över ENBO med detaljer för 42d träningsuppdrag](bilder/traningsuppdrag-airport-diagram-over-enbo-med-detaljer-for-42d.jpg)
+![Airport Diagram över ENBO med detaljer för 42d träningsuppdrag](bilder/traningsuppdrag-airport-diagram-over-enbo-med-detaljer-for-42d.png)
 
 *Airport Diagram över ENBO med detaljer för 42d träningsuppdrag*
 

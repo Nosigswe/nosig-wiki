@@ -11,7 +11,7 @@ Realistiska Svenska skins
 
 [Ladda ner](https://tinyurl.com/222zznyc)
 
-![Tempest1](bilder/liveries-il2-tempest1.jpg)
+![Tempest1](bilder/liveries-il2-tempest1.png)
 
 ## 56 Sqn. Tempest Mk.V
 
@@ -21,7 +21,7 @@ Semi-realistiska Nosig skins
 
 [Ladda ner](https://tinyurl.com/ycke85se)
 
-![Spitfire1](bilder/liveries-il2-spitfire1.jpg)
+![Spitfire1](bilder/liveries-il2-spitfire1.png)
 
 ## 66 Sqn. Spitfire Mk.V
 
@@ -47,7 +47,7 @@ Realistiska skins
 
 [Ladda ner](https://tinyurl.com/2hn3ehh9)
 
-![II.JG52 Nosig Chef](bilder/liveries-il2-ii-jg52-nosig-chef.jpg)
+![II.JG52 Nosig Chef](bilder/liveries-il2-ii-jg52-nosig-chef.png)
 
 ## JG52 Bf-109G-6
 
@@ -57,7 +57,7 @@ Realistiska Nosig skins
 
 [Ladda ner](https://tinyurl.com/y5bx87f5)
 
-![JG52 Nosig Chef Front](bilder/liveries-il2-jg52-nosig-chef-front.jpg)
+![JG52 Nosig Chef Front](bilder/liveries-il2-jg52-nosig-chef-front.png)
 
 ## JG52 Bf-109G-4
 
@@ -75,7 +75,7 @@ Realistiska Nosig skins
 
 [Ladda ner](https://tinyurl.com/573mafbs)
 
-![JG51 Nosig Vit14 Front](bilder/liveries-il2-jg51-nosig-vit14-front.jpg)
+![JG51 Nosig Vit14 Front](bilder/liveries-il2-jg51-nosig-vit14-front.png)
 
 ## JG51 Fw-190A-5
 

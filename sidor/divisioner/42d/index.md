@@ -3,7 +3,7 @@ titel: "42d Fighter Squadron"
 ordning: 4
 ---
 
-![42d fighter sq patch](bilder/42d-fighter-sq-patch.jpg)
+![42d fighter sq patch](bilder/42d-fighter-sq-patch.png)
 
 |  |  |
 | --- | --- |

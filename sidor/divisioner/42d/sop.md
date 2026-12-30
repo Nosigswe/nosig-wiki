@@ -3,13 +3,13 @@ titel: "42d SOP"
 ordning: 5
 ---
 
-![Before Take Off Read This](bilder/sop-before-take-off-read-this.jpg)
+![Before Take Off Read This](bilder/sop-before-take-off-read-this.png)
 
 [Video: 42d Fighter SOP](https://www.youtube.com/watch?v=AuvOsyEzm2k)
 
 ## Snabb uppstart
 
-![F-16 Cockpit overview](bilder/sop-f-16-cockpit-overview.jpg)
+![F-16 Cockpit overview](bilder/sop-f-16-cockpit-overview.png)
 
 Denna ordning behöver inte följas slaviskt och alla hittar sina varianter på vad man gör och när man gör det. Se den mer som en guide för att inte glömma någonting. Den är gjord för att följa ett flöde där man gör flera saker åt gången i samma område av cockpit.
 
@@ -107,7 +107,7 @@ Master mode för extern belysning. Normalt sett har vi denna i läge NORM. Tabel
 
 I DCS är Mode 4 IFF det som används och normalt sett ingenting vi behöver justera. Det finns dock en panel för att ändra Mode 1 och Mode 3, vilket är en transponderkod som även kan läsas av [LotAtc](https://www.lotatc.com/) som ofta används när vi har flygledning. Detta innebär att man också kan använda [riktiga transponderkoder](https://en.wikipedia.org/wiki/List_of_transponder_codes) för t.ex. radiobortfall (7600) och nödläge (7700) vilket i LotAtc då kommer att markeras med blinkande rött på det flygplan som har knappat in detta.
 
-![IFF-panelen med reglaget för Mode 1 och 3 inringat](bilder/sop-iff-panelen-med-reglaget-for-mode-1-och-3-inringat.jpg)
+![IFF-panelen med reglaget för Mode 1 och 3 inringat](bilder/sop-iff-panelen-med-reglaget-for-mode-1-och-3-inringat.png)
 
 *IFF-panelen med reglaget för Mode 1 och 3 inringat*
 
@@ -133,7 +133,7 @@ I 42d använder vi COM1 till kommunikation med omvärlden och COM2 för intern k
 
 COM1 ska också alltid ha [guard](https://en.wikipedia.org/wiki/Aircraft_emergency_frequency) (243 MHz) aktiverad. Läget ändras mellan MAIN och BOTH genom att trycka Dobber right (SEQ) där BOTH lyssnar både på vald frekvens samt guard och MAIN endast på vald frekvens.
 
-![F-16 UHF Guard](bilder/sop-f-16-uhf-guard.jpg)
+![F-16 UHF Guard](bilder/sop-f-16-uhf-guard.png)
 
 I 42d pratar vi oftast engelska över radion men det är inget krav. Prata svenska om du är obekväm med engelskan.
 
@@ -163,7 +163,7 @@ Taxiljus ska vara på när flygplanet förflyttas på marken. Vid längre stopp 
 
 När du ingår i en grupp i 42d ska du inte taxa med noshjulet på linjen, utan ha huvudställets ena hjul på linjen istället där höger/vänster hjul alterneras i flighten och ettan börjar normalt sett till höger (tänk högertrafik för att komma ihåg detta). Detta möjliggör högre taxihastighet och bättre koll framåt när sväng påbörjas eller hastighet förändras. Det tar en stund att få stopp på F-16 så om du leder en flight, kom ihåg att i god tid annonsera att du avser att bromsa.
 
-![42dtaxi](bilder/sop-42dtaxi.jpg)
+![42dtaxi](bilder/sop-42dtaxi.png)
 
 Hur vet man då om man har huvudstället på linjen? Om du placerar femman i HUD på linjen så kommer huvudstället på samma sida att vara på rätt plats.
 
@@ -215,15 +215,15 @@ Vi utför **inte** overhead break om något av följande råder:
 - Terrängen inte tillåter overhead break på ett säkert sätt
 - Flygledning har gett annan klarering
 
-![Procedur för hur overhead break går till i 42d Fighter Squadron](bilder/sop-procedur-for-hur-overhead-break-gar-till-i-42d-fighter.jpg)
+![Procedur för hur overhead break går till i 42d Fighter Squadron](bilder/sop-procedur-for-hur-overhead-break-gar-till-i-42d-fighter.png)
 
 *Procedur för hur overhead break går till i 42d Fighter Squadron*
 
-![Procedur för hur overhead break går till i F-16](bilder/sop-procedur-for-hur-overhead-break-gar-till-i-f-16.jpg)
+![Procedur för hur overhead break går till i F-16](bilder/sop-procedur-for-hur-overhead-break-gar-till-i-f-16.png)
 
 *Procedur för hur overhead break går till i F-16*
 
-![AoA-indikatorer i F-16](bilder/sop-aoa-indikatorer-i-f-16.jpg)
+![AoA-indikatorer i F-16](bilder/sop-aoa-indikatorer-i-f-16.png)
 
 *AoA-indikatorer i F-16*
 

@@ -32,7 +32,7 @@ För att navigera till och från hangarfartyget används TACAN, där båten sän
 
 ## Kontrollområden
 
-![Kontrollzoner](bilder/kontrollzoner.jpg)
+![Kontrollzoner](bilder/kontrollzoner.png)
 
 *Kontrollzoner*
 
@@ -52,7 +52,7 @@ Inom CCZ finns även Landing Signal Officers (LSO), vilka ansvarar för säkerhe
 
 ### Katapulter
 
-![Nimitz Class Flight Deck](bilder/nimitz-class-flight-deck.jpg)
+![Nimitz Class Flight Deck](bilder/nimitz-class-flight-deck.png)
 
 *Nimitz Class Flight Deck*
 
