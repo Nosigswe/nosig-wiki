@@ -1,11 +1,11 @@
 ---
 titel: "Flygplatsrutiner, steg 1"
-ordning: 1
+ordning: 2
 ---
 
-Vi flyger enligt visuella flygregler. Navigera på det du ser ut, och ta hjälp av ILS, TILS och TACAN när det behövs.
+Generellt flyger vi enligt visuella flygregler inom NOSIG. Navigation genomförs utefter visuella referenser, men kan ta hjälp av ILS, TILS och TACAN för att förenkla navigationen.
 
-Aktiv bana bestäms av ATC, ATIS, briefing eller pilot, i den ordningen. Säger ATIS att bana 27 är aktiv får bana 09 inte användas, om inte ATC bestämmer något annat.
+Aktiv bana på respektive flygplats bestäms av ATC, ATIS, briefing eller pilot, i den rangordningen. Finns det till exempel ett ATIS-meddelande som meddelar att bana 27 är aktiv får inte bana 09 användas, förutom ifall ATC säger så.
 
 ## Värden att kunna utantill
 
@@ -18,32 +18,62 @@ Aktiv bana bestäms av ATC, ATIS, briefing eller pilot, i den ordningen. Säger 
 
 ## Taxi
 
-Gör upp en plan innan du rullar: var du står, hur du tar dig till aktiv bana och åt vilket håll du lämnar flygplatsen. Då kan du också säga det på radion.
+Innan du börjar förflytta flygplanet är det bra att göra upp en plan för vad du har tänkt göra.
 
-Håll utkik efter korsande trafik på marken och i luften. Åk aldrig längre än du har meddelat. Har du anmält hållpunkten får du inte rulla ut på banan förrän du har meddelat det.
+Ta reda på var du står parkerad, hur du ska ta dig till aktiv bana och åt vilket håll du ska lämna flygplatsen för att sedan kunna meddela detta över radio.
+
+Tänk på att hålla utkik efter korsande trafik både på marken och i luften och åk inte längre än vad du har meddelat att du ska göra.
+
+Har du t.ex. meddelat att du ska åka till en hållpunkt för en bana får du inte rulla ut på banan förrän du har meddelat detta.
 
 **Radio:** \[Flygbas\], \[anropssignal\], taxar till väntplats \[aktiv bana\].
 
-## Start och utflygning
+## Start
 
 ### Rotestart
 
-Ledaren räknar ner. När första roten rullar väntar trean 10 sekunder innan andra roten följer. Formering i flank vänster så snart det går.
+Lead räknar ner för start. När första roten rullar, väntar #3 10 sekunder innan rote två rullar. Formering på första roten i flank vänster så snart det går.
 
 ### Staggered start
 
-Var och en startar för sig med 10 sekunders mellanrum. Formering på ledaren i flank vänster så snart det går.
+Individuell start med 10 sekunders separation. Formering på lead i flank vänster så snart det går.
 
-Flyg ut mot en punkt eller kompasskurs på 1500 fot eller lägre. Håll höjden till 8 nm från basen eller till den punkt som har bestämts.
+### Utflygning
+
+Efter start görs en utflygning som kan flygas mot en utflygningspunkt eller kompassriktning. Finns ATC kan den specificera en punkt, likaså kan detta specificeras i en briefing.
+
+Utflygning flygs på 1500 fot/450 meter AGL eller lägre om inte annat anges. Denna höjd hålls till 8 nm från basen eller till en förutbestämd punkt.
 
 **Radio:** \[Flygbas\], \[anropssignal\], ställer upp \[aktiv bana\]. Startar \[aktiv bana\]. \[Aktiv bana\] fri.
 
-## Landning i trafikvarv
+[Video: Startprocedur där en ensam F-16 taxar och startar på Senaki bana 09 med exit via "Nosiri"](https://www.youtube.com/watch?v=MlA-94Ff7H4)
 
-Alla flygplan och helikoptrar följer trafikvarvet om flygledningen inte säger annat. Vänstervarv är standard, men ta hänsyn till terrängen.
+## Landning
+
+För att undvika kollisioner i närheten av flygplatser ska flygplan och helikoptrar som landar följa ett trafikvarv, om inte ev. flygledning ger andra instruktioner.
+
+Om inget annat anges är **vänstervarv** standard, dvs. det flygs alltid med alla svängar åt vänster. Obs. att hänsyn ska tas till terräng eller andra faktorer som påverkar lämpligheten att flyga trafikvarvet åt vänster.
+
+Trafikvarvet flygs på 1600 fot/500 meter AGL om inte annat anges.
+
+Flighten bör vara etablerad på sin höjd 8 nm från basen.
+
+### Trafikvarv
+
+Ett normalt trafikvarv har rektangulär form, där banan ligger längs ena långsidan.
+
+1. Motvind ("upwind") är den del då flygplanet flyger rakt över landningsbanan.
+2. Tvärvind ("crosswind") ligger 90 grader mot banan.
+3. Medvind ("downwind") ligger parallellt med banan och flygs motsatt banans riktning (dvs. normalt med medvind, eftersom man vill ha motvind när man startar och landar).
+4. Bas ("base") nås efter ytterligare en 90 graders sväng.
+5. Final ("final") ligger i inflygningsriktningen i banans förlängning. På finalen sjunker flygplanet ner mot banan och landar.
 
 ![Vänstervarv kring bana 09: motvind över banan, tvärvind, medvind, bas och final](bilder/flygplatsrutiner-figur.svg)
 
-I mörker frångår vi trafikvarvet och går in på ILS, TILS eller TACAN.
-
 **Radio:** \[Flygbas\], \[anropssignal\], anmäler sig för landningsvarv. Ansluter på motvind, 1600 fot. Svänger bas/final \[aktiv bana\]. Lämnar \[aktiv bana\].
+
+[Video: Landningsprocedur där en ensam F-16 landar på Senaki bana 09 med ingång via "River west"](https://www.youtube.com/watch?v=4v1ObHCvUvI)
+
+### Mörker
+
+Vid mörkerflygning frångår vi trafikvarv, och använder inflygning via ILS, TILS och TACAN.

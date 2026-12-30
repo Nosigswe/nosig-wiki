@@ -6,10 +6,12 @@ Rutiner, samband och uppslagsverk för oss som flyger tillsammans. Skriven av me
 
 ## Grundläggande rutiner
 
+- [Om rutinerna](rutiner/index.md)
 - [Flygplatsrutiner, steg 1](rutiner/flygplatsrutiner.md)
 - [Kommunikation, steg 1](rutiner/kommunikation.md)
 - [Belysning](rutiner/belysning.md)
 - [Formationer](rutiner/formationer.md)
+- [Standardrutiner](rutiner/standardrutiner.md)
 
 ## Hangarfartyg
 
@@ -56,4 +58,5 @@ Rutiner, samband och uppslagsverk för oss som flyger tillsammans. Skriven av me
 ## Föreningen
 
 - [Om NOSIG](foreningen/om-nosig.md)
+- [Språk och förhållningsregler](foreningen/sprak-och-regler.md)
 - [Youtubekanaler](foreningen/youtubekanaler.md)

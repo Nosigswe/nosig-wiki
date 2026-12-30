@@ -1,6 +1,6 @@
 ---
 titel: "Kommunikation, steg 1"
-ordning: 2
+ordning: 3
 ---
 
 Nedan kapitel beskriver en mängd radiomeddelanden, vad de används till, och hur de bör vara uppbyggda. Vårt mål är att detta ska efterlevas så långt det går, men vet också att just radiokommunikation kan vara ett stort steg att bli bekväm med och det är mycket att hålla reda på. Det viktigaste är att göra sig förstådd, och inte på vilket sätt det görs. Under flygning inom NOSIG använder vi oss av [SRS](../program/srs.md) som kommunikationsmedel.

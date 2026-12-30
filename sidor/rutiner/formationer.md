@@ -1,6 +1,6 @@
 ---
 titel: "Formationer"
-ordning: 4
+ordning: 5
 ---
 
 ### Generellt om formationer

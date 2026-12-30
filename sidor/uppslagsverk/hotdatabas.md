@@ -7,37 +7,37 @@ Luftvärn, radar, fartyg och robotar i DCS. Räckvidd och höjd är inte verifie
 
 ## Luftvärn
 
-| NATO-namn | Enhet | RWR | Räckvidd, nm | Högsta höjd, fot | Styrning |
-| --- | --- | --- | --- | --- | --- |
-| SA-2 Guideline | S-75 Dvina | 2 | ?–28 | 82 000 | Radar, kommandoguidad |
-| SA-3 Goa | S-125 Neva/Pechora | 3 | 3,2–13,5 | 65 600 | Radar, kommandoguidad |
-| SA-5 Gammon | S-200 | 5 | ?–190 | 115 000 | Semiaktiv radar |
-| SA-6 Gainful | 2K12 Kub | 6 | 0,5–19,2 | 33 000 | Kommando, semiaktiv radar |
-| SA-8 Gecko | 9K33 Osa | 8 | 0,8–7,5 | 21 000 | Radar, kommandoguidad |
-| SA-9 Gaskin | 9K31 Strela-1 | – | 0,4–2,5 | 12 000 | IR |
-| SA-10 Grumble | S-300PS | 10, BB, CS | 3–40 | 150 000 | Semiaktiv radar |
-| SA-11 Gadfly | 9K37 Buk | 11, SD | ?–19,2 | 82 000 | Semiaktiv radar |
-| SA-13 Gopher | 9K35 Strela-10 | 13 | 0,4–2,8 | 15 000 | IR |
-| SA-15 Gauntlet | 9K330 Tor | 15 | 0,8–6,5 | 26 000 | Elektrooptisk, radar |
-| SA-19 Grison | 2K22M Tunguska | S6 | 0–4 | 16 000 | SACLOS |
-| – | MIM-104 Patriot | PT | 1,6–86 | 80 000 | TVM |
-| – | MIM-23 Hawk | HK | 1–25,6 | 45 000 | Semiaktiv radar |
-| – | NASAMS | NS | ?–8 | ? | TVM |
-| – | Rapier | RP, RT | ?–4,6 | 9 800 | Elektrooptisk, radar, SACLOS |
-| – | MIM-115 Roland | RO | 0,5–3,4 | 19 500 | Kommandoguidad |
-| – | Avenger ADS | – | 0,1–3,7 | 11 000 | IR |
-| – | MIM-72G Chaparral | – | 0,1–3 | 9 500 | IR |
-| – | M6 Linebacker | – | 0,1–2 | 11 000 | IR |
-| SA-18 Grouse | 3K39 Igla | – | 0,25–2,5 | 12 000 | IR |
-| – | FIM-92 Stinger | – | 0,1–2 | 6 500 | IR |
-| – | ZSU-57-2 Sparka | – | 0–6,5 | 14 000 | Optisk |
-| – | Flakpanzer Gepard | A | 0–2 | 9 500 | Radar |
-| – | M163 Vulcan | A | 0–1,4 | 4 500 | Radar, optisk |
-| – | ZSU-23-4 Sjilka | A | 0–1,3 | 6 500 | Radar |
-| – | ZU-23-3 Sergey | – | 0–1,3 | 6 500 | Optisk |
-| – | ZPU-1/2/4 | – | 0–0,7 | 4 500 | Optisk |
+| NATO-namn | Enhet | RWR | Målradar | Sökradar | Räckvidd, nm | Räckvidd, km | Höjd, fot | Höjd, m | Styrning |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| SA-2 Guideline | [S-75 Dvina](https://sv.wikipedia.org/wiki/S-75_Dvina) | 2 | [SNR-75 Fan Song](https://en.wikipedia.org/wiki/Fan_Song) | [P-12 Spoon Rest A](https://en.wikipedia.org/wiki/P-12_radar) | ?–28 | ?–52 | ?–82 000 | ?–25 000 | Radar, kommandoguidad |
+| SA-3 Goa | [S-125 Neva/Pechora](https://sv.wikipedia.org/wiki/S-125) | 3 | [SNR-125 Low Blow](https://www.radartutorial.eu/19.kartei/11.ancient/karte032.en.html#:~:text=Russian%20designator%3A%20S%2D125%20%E2%80%9C,flying%20targets%20through%20heavy%20clutter.) | [P-19 Flat Face](https://en.wikipedia.org/wiki/P-19_radar) | 3,2–13,5 | 6–25 | 700–65 600 | 215–20 000 | Radar, kommandoguidad |
+| SA-5 Gammon | [S-200](https://sv.wikipedia.org/wiki/S-200) | 5 | [5N26 Square Pair](https://www.radartutorial.eu/19.kartei/06.missile/karte009.en.html) | [ST-68U Tin Shield](https://www.radartutorial.eu/19.kartei/11.ancient/karte059.en.html) | ?–190 | ?–352 | ?–115 000 | ?–35 000 | Semiaktiv radar |
+| SA-6 Gainful | [2K12 Kub](https://sv.wikipedia.org/wiki/2K12_Kub) | 6 | [1S91 Straight Flush](https://en.wikipedia.org/wiki/2K12_Kub#1S91_radar) | [P-12 Spoon Rest](https://en.wikipedia.org/wiki/P-12_radar) | 0,5–19,2 | 1–35 | 100–33 000 | 30–10 000 | Kommando, semiaktiv radar |
+| SA-8 Gecko | [9K33 Osa](https://sv.wikipedia.org/wiki/9K33_Osa) | 8 | Integrerad [Land Roll](https://sv.wikipedia.org/wiki/9K33_Osa#Radarsystem) | – | 0,8–7,5 | 1,5–14 | 50–21 000 | 15–6 400 | Radar, kommandoguidad |
+| SA-9 Gaskin | [9K31 Strela-1](https://sv.wikipedia.org/wiki/9K31_Strela-1) | – | – | – | 0,4–2,5 | 0,8–4,6 | 100–12 000 | 30–3 600 | IR |
+| SA-10 Grumble | [S-300PS](https://sv.wikipedia.org/wiki/S-300) | 10, BB, CS | [30N6E Flap Lid](https://www.radartutorial.eu/19.kartei/06.missile/karte005.en.html) | [64H6E Big Bird](https://www.radartutorial.eu/19.kartei/06.missile/karte014.en.html), [76N6 Clam Shell](https://www.radartutorial.eu/19.kartei/04.battle/karte014.en.html) | 3–40 | 5,5–74 | 50–150 000 | 15–45 000 | Semiaktiv radar |
+| SA-11 Gadfly | [9K37 Buk](https://sv.wikipedia.org/wiki/9K37_Buk) | 11, SD | Integrerad [Fire Dome](https://sv.wikipedia.org/wiki/9K37_Buk#Radar) | [9S18M1 Snow Drift](https://en.wikipedia.org/wiki/Buk_missile_system) | ?–19,2 | ?–35 | 60–82 000 | 18–25 000 | Semiaktiv radar |
+| SA-13 Gopher | [9K35 Strela-10](https://sv.wikipedia.org/wiki/9K35_Strela-10) | 13 | Integrerad [Snap Shot](https://sv.wikipedia.org/wiki/9K35_Strela-10#Konstruktion) | – | 0,4–2,8 | 0,8–5 | 75–15 000 | 23–4 500 | IR |
+| SA-15 Gauntlet | [9K330 Tor](https://sv.wikipedia.org/wiki/9K330_Tor) | 15 | Integrerad [Scrum Half](https://sv.wikipedia.org/wiki/9K330_Tor#Radar) | – | 0,8–6,5 | 1,5–12 | 60–26 000 | 18–7 900 | Elektrooptisk, radar |
+| SA-19 Grison | [2K22M Tunguska](https://sv.wikipedia.org/wiki/2K22_Tunguska) | S6 | – | – | 0–4 | 0–7,5 | 0–16 000 | 0–4 800 | SACLOS |
+| – | [MIM-104 Patriot](https://sv.wikipedia.org/wiki/MIM-104_Patriot) | PT | [AN/MPQ-53/65 STR](https://www.radartutorial.eu/19.kartei/06.missile/karte003.en.html) | – | 1,6–86 | 3–160 | 200–80 000 | 61–24 500 | TVM |
+| – | [MIM-23 Hawk](https://sv.wikipedia.org/wiki/MIM-23_HAWK) | HK | [AN/MPQ-46 HPIR](https://en.wikipedia.org/wiki/MIM-23_Hawk#Radars) | [AN/MPQ-50 PAR](https://www.radartutorial.eu/19.kartei/11.ancient/karte039.en.html), [AN/MPQ-55 CWAR](https://www.radartutorial.eu/19.kartei/11.ancient/karte036.en.html) | 1–25,6 | 1,8–47 | 450–45 000 | 140–14 000 | Semiaktiv radar |
+| – | [NASAMS](https://en.wikipedia.org/wiki/NASAMS) | NS | [AN/MPQ-64F1](https://en.wikipedia.org/wiki/AN/MPQ-64_Sentinel) | – | ?–8 | ?–15 | ? | ? | TVM |
+| – | [Rapier](https://sv.wikipedia.org/wiki/British_Aircraft_Corporation_Rapier) | RP, RT | Integrerad | [Blindfire](https://en.wikipedia.org/wiki/Rapier_%28missile%29) | ?–4,6 | ?–8,5 | ?–9 800 | ?–3 000 | Elektrooptisk, radar, SACLOS |
+| – | [MIM-115 Roland](https://en.wikipedia.org/wiki/Roland_%28missile%29) | RO | Integrerad | [Roland](https://en.wikipedia.org/wiki/Roland_%28missile%29) | 0,5–3,4 | 1–6,3 | 30–19 500 | 9–6 000 | Kommandoguidad |
+| – | [Avenger ADS](https://en.wikipedia.org/wiki/AN/TWQ-1_Avenger) | – | – | – | 0,1–3,7 | 0,2–6,8 | 0–11 000 | 0–3 300 | IR |
+| – | [MIM-72G Chaparral](https://en.wikipedia.org/wiki/MIM-72_Chaparral) | – | – | – | 0,1–3 | 0,2–5,5 | 150–9 500 | 46–2 900 | IR |
+| – | [M6 Linebacker](https://en.wikipedia.org/wiki/Bradley_Fighting_Vehicle#M6_Linebacker) | – | – | – | 0,1–2 | 0,2–3,7 | 0–11 000 | 0–3 300 | IR |
+| SA-18 Grouse | [3K39 Igla](https://sv.wikipedia.org/wiki/9K38_Igla) | – | – | – | 0,25–2,5 | 0,46–4,6 | 0–12 000 | 0–3 600 | IR |
+| – | [FIM-92 Stinger](https://sv.wikipedia.org/wiki/FIM-92_Stinger) | – | – | – | 0,1–2 | 0,18–3,7 | 0–6 500 | 0–2 000 | IR |
+| – | [ZSU-57-2 Sparka](https://sv.wikipedia.org/wiki/ZSU-57-2) | – | – | – | 0–6,5 | 0–12 | 0–14 000 | 0–4 300 | Optisk |
+| – | [Flakpanzer Gepard](https://sv.wikipedia.org/wiki/Flakpanzer_Gepard) | A | – | – | 0–2 | 0–3,7 | 0–9 500 | 0–3 000 | Radar |
+| – | [M163 Vulcan](https://sv.wikipedia.org/wiki/M61_Vulcan#Vulcan_Air_Defense_System_%28VADS%29) | A | – | – | 0–1,4 | 0–2,6 | 0–4 500 | 0–1 400 | Radar, optisk |
+| – | [ZSU-23-4 Sjilka](https://sv.wikipedia.org/wiki/ZSU-23-4) | A | – | – | 0–1,3 | 0–2,4 | 0–6 500 | 0–2 000 | Radar |
+| – | [ZU-23-3 Sergey](https://sv.wikipedia.org/wiki/ZU-23) | – | – | – | 0–1,3 | 0–2,4 | 0–6 500 | 0–2 000 | Optisk |
+| – | [ZPU-1/2/4](https://en.wikipedia.org/wiki/ZPU) | – | – | – | 0–0,7 | 0–1,3 | 0–4 500 | 0–1 400 | Optisk |
 
-Ett streck betyder att systemet saknar RWR-kod eller NATO-namn. Ett frågetecken betyder att värdet är okänt.
+Räckvidd och höjd anges som lägsta–högsta värde. Ett streck betyder att uppgiften saknas eller inte gäller för systemet. Ett frågetecken betyder att värdet är okänt.
 
 ## Radar
 
